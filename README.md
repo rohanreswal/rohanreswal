@@ -1,119 +1,64 @@
-<!-- Animated Header -->
-<div align="center">
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Sohan Reswal. Frontend Developer building with React.js and Next.js. React Developer at The Loom. 4+ years, Delhi, India." />
+</p>
 
-# 👋 Hi, I'm Sohan Reswal
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="Frontend Developer with 4+ years of experience building responsive, high-performance web applications with React.js, Next.js, JavaScript (ES6+) and GraphQL, including PWA e-commerce and Shopify. I turn Figma and Adobe XD designs into pixel-perfect, cross-browser, SEO-friendly interfaces. Right now: building ethnic fashion e-commerce at The Loom." />
+</p>
 
-### Senior Frontend Developer | React.js & Next.js Specialist
+<p align="center">
+  <a href="https://linkedin.com/in/its-dev-sohan"><img src="./assets/linkedin.svg" width="49%" alt="LinkedIn: in/its-dev-sohan" /></a>
+  <a href="mailto:rohanreswal8750@gmail.com"><img src="./assets/email.svg" width="49%" alt="Email: rohanreswal8750@gmail.com" /></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Frontend+Developer;React.js+%7C+Next.js+Developer;4%2B+Years+of+Experience;Building+Modern+Web+Experiences" alt="Typing SVG" />
+<p align="center">
+  <img src="./assets/strengths.svg" width="100%" alt="Strengths: React and Next.js interfaces, PWA and Shopify e-commerce, speed and SEO." />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=rohanreswal&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<p align="center">
+  <img src="./assets/workflow.svg" width="100%" alt="Workflow: design in Figma and Adobe XD, build components in React.js and Next.js, connect data with GraphQL, optimize speed and SEO, ship." />
+</p>
 
-</div>
+<p align="center">
+  <img src="./assets/header-work.svg" width="100%" alt="Featured work" />
+</p>
 
----
+<p align="center">
+  <a href="https://theloom.in"><img src="./assets/the-loom.svg" width="100%" alt="The Loom: ethnic fashion PWA e-commerce platform. React.js, GraphQL, PWA, Tailwind CSS." /></a>
+</p>
 
-## 🚀 About Me
+<p align="center">
+  <a href="https://nectarinnovations.com"><img src="./assets/nectar-innovations.svg" width="49%" alt="Nectar Innovations: SEO-friendly corporate website. Next.js, Material UI." /></a>
+  <a href="https://thinkchat.io"><img src="./assets/thinkchat.svg" width="49%" alt="ThinkChat: real-time communication platform. Next.js, Material UI." /></a>
+  <a href="https://lanternmeds.com"><img src="./assets/lantern-meds.svg" width="49%" alt="Lantern Meds: custom storefront with optimized checkout. Shopify." /></a>
+  <a href="https://cosmosheer.com"><img src="./assets/cosmosheer.svg" width="49%" alt="Cosmosheer: responsive e-commerce theme customization. Shopify." /></a>
+  <a href="https://eternelleaesthetics.in"><img src="./assets/eternelle-aesthetics.svg" width="49%" alt="Eternelle Aesthetics: beauty and wellness website. HTML, CSS, JavaScript, SASS." /></a>
+  <a href="https://drsandhyabala.com"><img src="./assets/dr-sandhya-bala.svg" width="49%" alt="Dr. Sandhya Bala Clinic: fast-loading healthcare website. HTML, CSS, JavaScript." /></a>
+</p>
 
-I'm a passionate **Frontend Developer with 4+ years of professional experience** specializing in building modern, responsive, scalable and high-performance web applications.
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: JavaScript (ES6+), HTML5, CSS3, SASS/SCSS, React.js, Next.js, GraphQL, jQuery, Tailwind CSS, Material UI, Styled Components, Bootstrap, PWA Studio, Shopify, WordPress, Git, GitHub, GitLab, VS Code, Cursor, Figma, Adobe XD." />
+</p>
 
-- 💼 Currently working as a React Developer at The Loom.
-- ⚛️ Experienced in React.js, Next.js and JavaScript.
-- 🛍️ Experienced in PWA E-commerce and Shopify development.
-- 🎨 Skilled in converting Figma and Adobe XD designs into pixel-perfect interfaces.
-- ⚡ Passionate about performance optimization and reusable components.
-- 📍 Based in Delhi, India.
+<p align="center">
+  <img src="./assets/experience.svg" width="100%" alt="React Developer at The Loom, March 2025 to present. Senior Frontend Developer at Digilantern Pvt. Ltd., September 2022 to March 2025. BCA, IGNOU, 2020 to 2023." />
+</p>
 
----
+<details>
+<summary><b>Read my experience as text</b></summary>
 
-## 💻 Tech Stack & Tools
+### React Developer, The Loom (March 2025 to present)
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-pink?style=for-the-badge&logo=sass&logoColor=white)
+- Develop and maintain scalable, responsive React.js web apps for [theloom.in](https://theloom.in), a PWA-based ethnic fashion store.
+- Integrate GraphQL endpoints across product listing, product detail and shopping flows.
+- Contributed to PWA features that improved the mobile experience and conversion rates.
+- Build reusable components with Material UI, Tailwind CSS and Styled Components.
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+### Senior Frontend Developer, Digilantern Pvt. Ltd. (September 2022 to March 2025)
 
-### UI & Styling
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+- Converted Figma and Adobe XD designs into pixel-perfect, interactive, responsive pages.
+- Built mobile-first websites that work across Chrome, Firefox, Safari and Edge.
+- Improved page load speed by optimizing images, minifying CSS and JavaScript, and removing render-blocking resources.
+- Implemented structured data, meta tags and semantic HTML for SEO.
 
-### E-commerce & Tools
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 💼 Professional Experience
-
-**React Developer — The Loom**
-March 2025 – Present
-
-**Senior Frontend Developer — Digilantern Pvt. Ltd.**
-September 2022 – March 2025
-
----
-
-## 🌟 Featured Projects
-
-| Project | Description | Technology |
-|---|---|---|
-| [The Loom](https://theloom.in) | PWA E-commerce | React, GraphQL |
-| [Nectar Innovations](https://nectarinnovations.com) | Corporate Website | Next.js, MUI |
-| [ThinkChat](https://thinkchat.io) | Communication Platform | Next.js, MUI |
-| [Lantern Meds](https://lanternmeds.com) | E-commerce Store | Shopify |
-| [Cosmosheer](https://cosmosheer.com) | E-commerce Website | Shopify |
-| [Eternelle Aesthetics](https://eternelleaesthetics.in) | Beauty & Wellness | HTML, CSS, JS |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rohanreswal&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanreswal&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=rohanreswal&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/its-dev-sohan">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:rohanreswal8750@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/rohanreswal">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Building beautiful interfaces, one component at a time."
-
-⭐ Thanks for visiting my profile!
-
-</div>
+</details>
