@@ -1,6 +1,6 @@
 # Hi there, I'm Sohan Reswal 👋
 
-### Senior Frontend Developer | React.js & Next.js Specialist
+### Senior Frontend Developer | JavaScript | React.js & Next.js Specialist
 
 🚀 Frontend Developer with **4+ years of professional experience** building modern, scalable, responsive and high-performance web applications.
 
