@@ -1,46 +1,119 @@
-# Hi there, I'm Sohan Reswal 👋
+<!-- Animated Header -->
+<div align="center">
 
-### Senior Frontend Developer | JavaScript | React.js & Next.js Specialist
+# 👋 Hi, I'm Sohan Reswal
 
-🚀 Frontend Developer with **4+ years of professional experience** building modern, scalable, responsive and high-performance web applications.
+### Senior Frontend Developer | React.js & Next.js Specialist
 
-I specialize in creating pixel-perfect user interfaces, developing reusable components, optimizing website performance and delivering exceptional user experiences.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Frontend+Developer;React.js+%7C+Next.js+Developer;4%2B+Years+of+Experience;Building+Modern+Web+Experiences" alt="Typing SVG" />
 
-### 💻 Technical Expertise
+<img src="https://komarev.com/ghpvc/?username=rohanreswal&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
-- **Languages:** JavaScript (ES6+), HTML5, CSS3, SASS/SCSS
-- **Frameworks:** React.js, Next.js
-- **Data:** GraphQL
-- **UI & Styling:** Tailwind CSS, Material UI, Bootstrap, Styled Components
-- **E-commerce:** PWA Studio, Shopify, WordPress
-- **Tools:** Git, GitHub, GitLab, VS Code, Cursor, Figma, Adobe XD
+</div>
 
-### 💼 Professional Experience
+---
 
-- **React Developer** — The Loom (March 2025 – Present)
-- **Senior Frontend Developer** — Digilantern Pvt. Ltd. (September 2022 – March 2025)
+## 🚀 About Me
 
-### 🚀 Featured Projects
+I'm a passionate **Frontend Developer with 4+ years of professional experience** specializing in building modern, responsive, scalable and high-performance web applications.
 
-- [The Loom](https://theloom.in) — PWA E-commerce Platform
-- [Nectar Innovations](https://nectarinnovations.com) — Corporate Website
-- [ThinkChat](https://thinkchat.io) — Communication Platform
-- [Lantern Meds](https://lanternmeds.com) — Shopify Store
-- [Cosmosheer](https://cosmosheer.com) — E-commerce Website
-- [Eternelle Aesthetics](https://eternelleaesthetics.in) — Beauty & Wellness Website
+- 💼 Currently working as a React Developer at The Loom.
+- ⚛️ Experienced in React.js, Next.js and JavaScript.
+- 🛍️ Experienced in PWA E-commerce and Shopify development.
+- 🎨 Skilled in converting Figma and Adobe XD designs into pixel-perfect interfaces.
+- ⚡ Passionate about performance optimization and reusable components.
+- 📍 Based in Delhi, India.
 
-### 📊 What I Focus On
+---
 
-- Responsive and pixel-perfect UI development
-- Reusable and maintainable component architecture
-- Website performance optimization
-- SEO-friendly development
-- Cross-browser compatibility
-- Progressive Web Applications
+## 💻 Tech Stack & Tools
 
-### 🤝 Let's Connect
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
+![SASS](https://img.shields.io/badge/SASS-pink?style=for-the-badge&logo=sass&logoColor=white)
 
-- **LinkedIn:** [Sohan Reswal](https://linkedin.com/in/its-dev-sohan)
-- **GitHub:** [@rohanreswal](https://github.com/rohanreswal)
+### Frameworks & Libraries
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+
+### UI & Styling
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### E-commerce & Tools
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 💼 Professional Experience
+
+**React Developer — The Loom**
+March 2025 – Present
+
+**Senior Frontend Developer — Digilantern Pvt. Ltd.**
+September 2022 – March 2025
+
+---
+
+## 🌟 Featured Projects
+
+| Project | Description | Technology |
+|---|---|---|
+| [The Loom](https://theloom.in) | PWA E-commerce | React, GraphQL |
+| [Nectar Innovations](https://nectarinnovations.com) | Corporate Website | Next.js, MUI |
+| [ThinkChat](https://thinkchat.io) | Communication Platform | Next.js, MUI |
+| [Lantern Meds](https://lanternmeds.com) | E-commerce Store | Shopify |
+| [Cosmosheer](https://cosmosheer.com) | E-commerce Website | Shopify |
+| [Eternelle Aesthetics](https://eternelleaesthetics.in) | Beauty & Wellness | HTML, CSS, JS |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rohanreswal&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanreswal&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=rohanreswal&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/its-dev-sohan">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:rohanreswal8750@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/rohanreswal">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Building beautiful interfaces, one component at a time."
 
 ⭐ Thanks for visiting my profile!
+
+</div>
